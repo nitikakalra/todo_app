@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Todo Cards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List — Cards & Tags</h1>
+
+    <form id="addForm" class="add-form">
+      <input id="title" placeholder="Task title" required />
+      <input id="description" placeholder="Short description (optional)" />
+      <select id="status">
+        <option value="not-started">Not started</option>
+        <option value="in-progress">In progress</option>
+        <option value="backlog">Backlog</option>
+        <option value="done">Done</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div id="filters" class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="not-started">Not started</button>
+      <button data-filter="in-progress">In progress</button>
+      <button data-filter="backlog">Backlog</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <div id="tasks" class="tasks-grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
